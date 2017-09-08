@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [DropBot test board](#dropbot-test-board)
+  - [Loading DropBot test board](#loading-dropbot-test-board)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## DropBot test board
 
 The DropBot test board is a printed circuit board with a 10 pF capacitor
