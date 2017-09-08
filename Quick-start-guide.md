@@ -13,15 +13,17 @@
 
 # DropBot on-board diagnostic tests
 
-## Run all tests
+## Comprehensive self-test report
 
-**Insert DropBot test board before running tests.**
+**IMPORTANT: Insert [[DropBot test board]] before running full test suite.**
 
-Run all DropBot on-board self-diagnostic tests.
+From MicroDrop, it is possible to run all DropBot on-board self-diagnostic tests and generate a summary report.
 
-Record test results as JSON and results summary as a Word document.
+The test results are recorded in JSON and a results summary is generated as a Word document.
 
-![Run all diagnostic tests](run_all_tests.gif)
+The full set of self-tests may be launched as shown below:
+
+  ![Run all diagnostic tests](run_all_tests.gif)
 
 ------------------------------------------------------------------------
 
