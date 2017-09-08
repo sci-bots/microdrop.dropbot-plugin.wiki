@@ -33,6 +33,6 @@ other channels.
 
 ## Test all channels
 
-**[[Insert DropBot test board]] before running this test.**
+**Insert [[DropBot test board]] before running this test.**
 
 ![Test all channels](test_channels.gif)
