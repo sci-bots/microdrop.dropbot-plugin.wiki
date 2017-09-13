@@ -2,14 +2,25 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [DropBot firmware updates](#dropbot-firmware-updates)
 - [DropBot on-board diagnostic tests](#dropbot-on-board-diagnostic-tests)
-  - [Run all tests](#run-all-tests)
+  - [Comprehensive self-test report](#comprehensive-self-test-report)
   - [Test high voltage](#test-high-voltage)
   - [Test on-board feedback calibration](#test-on-board-feedback-calibration)
   - [Test for shorts between channels](#test-for-shorts-between-channels)
   - [Test all channels](#test-all-channels)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+# DropBot firmware updates
+
+The DropBot MicroDrop plugin automatically offers to update the DropBot
+firmware if a new version is available.
+
+For example:
+
+  ![Update firmware](update_firmware.gif)
+
 
 # DropBot on-board diagnostic tests
 
