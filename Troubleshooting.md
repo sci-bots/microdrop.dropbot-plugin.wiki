@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Unable to connect to DropBot from MicroDrop](#unable-to-connect-to-dropbot-from-microdrop)
+  - [What should I do if I encounter a DropBot connection error?](#what-should-i-do-if-i-encounter-a-dropbot-connection-error)
+  - [Potential causes of DropBot connection failure](#potential-causes-of-dropbot-connection-failure)
+    - [12V power supply not connected or not functioning (i.e., `NoPower` error)](#12v-power-supply-not-connected-or-not-functioning-ie-nopower-error)
+    - [Mismatch between MicroDrop plugin version and DropBot firmware](#mismatch-between-microdrop-plugin-version-and-dropbot-firmware)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Unable to connect to DropBot from MicroDrop
 
 When launching MicroDrop, a warning dialog is displayed if a connection to the DropBot cannot be established.
