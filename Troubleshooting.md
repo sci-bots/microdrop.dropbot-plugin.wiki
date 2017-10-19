@@ -39,7 +39,10 @@ If the 12V power supply is not connected or not functioning, MicroDrop will enco
 The `NoPower` exception is logged to the MicroDrop console window, e.g.:  
     ![image](https://user-images.githubusercontent.com/823355/31638432-921deab4-b2a1-11e7-81b5-5d121b0fbbd2.png)
 
-**How to resolve:** Connect 12V power supply to DropBot; ensure power "brick" LED is on.
+**Solution:**
+
+ 1. Connect 12V power supply to DropBot.
+ 2. Ensure power "brick" LED is on.
 
 ### Mismatch between MicroDrop plugin version and DropBot firmware
 
