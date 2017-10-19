@@ -32,10 +32,14 @@ If difficulty connecting to the DropBot from MicroDrop persists after verifying 
  
 ### 12V power supply not connected or not functioning (i.e., `NoPower` error)
 
-If the 12V power supply is not connected or not functioning, MicroDrop will encounter a `NoPower` exception and will display a `"Warning"` dialog with the message `"Could not connect to control board on port ..."`.
+If the 12V power supply is not connected or not functioning, MicroDrop will encounter a `NoPower` exception and will display a `"Warning"` dialog with the message `"Could not connect to control board on port ..."` and a second warning dialog will display the following message (as of DropBot firmware version 1.34.1):
+
+![Check 12V warning](https://user-images.githubusercontent.com/823355/31780051-a6078922-b4c2-11e7-9000-c87d7be030f2.png)
 
 The `NoPower` exception is logged to the MicroDrop console window, e.g.:  
     ![image](https://user-images.githubusercontent.com/823355/31638432-921deab4-b2a1-11e7-81b5-5d121b0fbbd2.png)
+
+**How to resolve:** Connect 12V power supply to DropBot; ensure power "brick" LED is on.
 
 ### Mismatch between MicroDrop plugin version and DropBot firmware
 
